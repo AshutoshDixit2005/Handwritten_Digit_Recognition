@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Handwritten Digit Recognition</title>
+    <style>
+        canvas {
+            border: 2px solid black;
+            background: black;
+            touch-action: none;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Draw a Digit (0–9)</h2>
+
+<canvas id="canvas" width="280" height="280"></canvas>
+<br><br>
+
+<button onclick="clearCanvas()">Clear</button>
+<button onclick="predict()">Predict</button>
+
+<h3 id="result"></h3>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
